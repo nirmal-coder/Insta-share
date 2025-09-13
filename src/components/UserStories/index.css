@@ -1,0 +1,53 @@
+.slick-container {
+  width: 80%;
+  max-width: 1000px;
+  margin-top: 20px;
+}
+
+.logo-image {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+
+
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+}
+
+.slick-prev,
+.slick-next {
+  background-color: #989898;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+}
+
+.slick-item {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+}
+.slick-item img {
+  margin: 0px auto;
+}
+.slick-item p {
+  text-align: center;
+  font-size: 12px;
+  width: 10ch; /* Limits display to 10 characters (including spaces) */
+  white-space: nowrap; /* Prevents wrapping */
+  overflow: hidden; /* Hides overflow content */
+  text-overflow: ellipsis; /* Adds ellipsis at the end */
+  padding: 0px 3px;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .slick-item p {
+    font-size: 12px;
+    width: 15ch; /* Limits display to 10 characters (including spaces) */
+  }
+}

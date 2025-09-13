@@ -1,0 +1,134 @@
+.userDetails_loader {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.userDetails_container {
+  padding: 10px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.userDetails_container header {
+  padding: 0 24px;
+}
+
+.userDetails_userName {
+  font-weight: 300;
+  font-size: 16px;
+  margin-bottom: 1rem;
+}
+
+.userDetails_header {
+  display: flex;
+  align-items: center;
+  gap: 0 20px;
+}
+
+.userDetails_header img {
+  width: 25%;
+  max-width: 180px;
+  border-radius: 50%;
+}
+.userDetails_header--counts {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.userDetails_header--counts div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 1rem;
+}
+.userDetails_header--counts h3 {
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .userDetails_userName {
+    font-size: 1.7rem;
+  }
+  .userDetails_header--counts div {
+    flex-direction: row;
+    gap: 0 0.5rem;
+  }
+}
+
+.userDetails_bio h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-block: 0.8rem;
+}
+.userDetails_bio p {
+  font-size: 0.8rem;
+}
+
+@media (min-width: 768px) {
+  .userDetails_bio p {
+    font-size: 1rem;
+  }
+}
+
+.userDetails_stories {
+  display: flex;
+  align-items: center;
+  gap: 0 1rem;
+  list-style: none;
+  padding-left: 0;
+  margin: 16px 0;
+}
+
+.userDetails_stories li {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1px solid #dbdbdb;
+  padding: 3px;
+}
+
+.userDetails_stories li img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+@media (min-width: 768px) {
+  .userDetails_stories li {
+    width: 76px;
+    height: 76px;
+  }
+}
+
+.userDetails_posts header {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+  border-top: 1px solid #dbdbdb;
+  padding: 16px;
+}
+
+.userDetails_posts--grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  list-style: none;
+  margin: 1rem auto;
+  padding-left: 0;
+}
+
+.userDetails_posts--grid img {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .userDetails_posts--grid {
+    gap: 16px;
+  }
+}

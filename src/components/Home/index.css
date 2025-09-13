@@ -1,0 +1,16 @@
+.home_container {
+  width: 100vw;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  background-color: #fff;
+  /* border: 1px solid green; */
+}
+
+.home {
+  width: min(100%, 1100px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

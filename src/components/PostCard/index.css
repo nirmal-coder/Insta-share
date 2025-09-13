@@ -1,0 +1,112 @@
+.post_container {
+  width: 96%;
+  background-color: #fff;
+  list-style: none;
+  color: var(--main-color);
+  margin: 0 auto;
+  margin-bottom: 25px;
+}
+.post_header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  column-gap: 16px;
+  padding: 10px;
+}
+.profilePic_container {
+  background: linear-gradient(
+    45deg,
+    #e20337,
+    #c60188,
+    #7700c3
+  ); /* Gradient background */
+  padding: 2px; /* Space for the border */
+  border-radius: 50%; /* Optional: Rounded corners */
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.post_header img {
+  width: 24px;
+  height: 24px;
+  padding: 2px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+.post_header p {
+  font-weight: 500;
+}
+
+.posted_image {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  aspect-ratio: 24/25;
+  image-rendering: auto;
+}
+
+.post_buttons_container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  column-gap: 16px;
+  padding: 8px 24px 0px 24px;
+}
+
+.post_buttons_container button {
+  background-color: transparent;
+  border: 0;
+  padding: 0;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--main-color);
+}
+
+.likeIcon {
+  font-size: 20px;
+}
+
+.description_container {
+  padding: 8px 24px;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.likesCount {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.description_container span {
+  font-weight: 500;
+}
+
+.createdAt {
+  color: #989898;
+}
+
+.description_container p {
+  margin-block: 0.5rem;
+  font-size: 0.8rem;
+}
+
+@media (min-width: 768px) {
+  .post_container {
+    border: 1px solid #dbdbdb;
+  }
+  .post_header {
+    padding: 15px;
+  }
+  .post_header img {
+    width: 28px;
+  }
+  .posted_image {
+    aspect-ratio: 16/9;
+  }
+  .description_container p {
+    margin-block: 0.9rem;
+    font-size: 0.9rem;
+  }
+}

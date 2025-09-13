@@ -1,0 +1,44 @@
+.NotFound {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.NotFound img {
+  width: 160px;
+}
+.NotFound h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-block: 20px;
+}
+
+.NotFound p {
+  font-size: 1rem;
+  color: var(--secondary-color);
+  margin-block: 20px;
+}
+
+.NotFound button {
+  background-color: var(--primary-color);
+  padding: 12px 32px;
+  margin-block: 20px;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+}
+
+@media (min-width: 768px) {
+  .NotFound h3 {
+    font-size: 1.8rem;
+  }
+  .NotFound p {
+    font-size: 1.3rem;
+  }
+  .NotFound img {
+    width: 270px;
+  }
+}

@@ -1,0 +1,11 @@
+.post_ul_container {
+  padding-left: 0;
+  width: 100%;
+  max-width: 900px;
+}
+.searchResult {
+  font-size: 24px;
+  font-weight: 500;
+  align-self: flex-start;
+  margin-block: 1rem;
+}
